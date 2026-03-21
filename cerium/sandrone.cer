@@ -1,4 +1,5 @@
 // NOTE: This is just some rough sketch of what the finished library could look like. Pointes should probably replaced with offsets.
+// TODO: file format should differentiate between pointers and concrete values -> pointers are offset after inclusion
 
 fn sandrone::fast_sigmoid(x: f16) -> f16 {
     x / (1 + (x alias u16 & 32767) alias f16)
@@ -6,6 +7,10 @@ fn sandrone::fast_sigmoid(x: f16) -> f16 {
 
 fn sandrone::relu(x: f16) -> f16 {
     if x < 0.0 { 0.0 } else { x }
+}
+
+fn sandrone::linear(x: f16) -> f16 {
+    x
 }
 
 const ACTIVATION_FUNCTIONS: &[&fn(f16) -> f16] = &[sandrone::fast_sigmoid, sandrone::relu];
