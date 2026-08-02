@@ -9,6 +9,7 @@ mod activation_functions;
 
 // TODO: implement back propagation
 // TODO: run code on GPU
+// TODO: don't treat input layer separately
 
 fn main() {
     let test_cases = [
